@@ -1,0 +1,23 @@
+.add-employee-modal__form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.add-employee-modal__row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.add-employee-modal__success {
+  margin: 0;
+  color: var(--text-secondary, #5c6370);
+  line-height: 1.5;
+}
+
+@media (max-width: 520px) {
+  .add-employee-modal__row {
+    grid-template-columns: 1fr;
+  }
+}

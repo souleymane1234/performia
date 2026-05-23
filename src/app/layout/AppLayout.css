@@ -1,0 +1,18 @@
+.app-shell {
+  display: flex;
+  min-height: 100svh;
+  background: var(--bg-subtle);
+}
+
+.app-shell__main {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.app-shell__main > .eval-module {
+  flex: 1;
+  min-height: 0;
+}

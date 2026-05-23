@@ -1,0 +1,124 @@
+.eval-form__form-source {
+  margin: -12px 0 20px;
+  padding: 12px 16px;
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  background: var(--brand-soft);
+  border: 1px solid rgba(59, 123, 246, 0.2);
+  border-radius: var(--radius);
+}
+
+.eval-form__form-source strong {
+  color: var(--brand);
+}
+
+.eval-form__form-source--muted {
+  color: var(--text-muted);
+}
+
+.eval-form__error--inline {
+  margin-bottom: 1rem;
+}
+
+.eval-form__topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 28px;
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
+}
+
+.eval-form__back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.eval-form__back:hover {
+  color: var(--brand);
+}
+
+.eval-form__error {
+  margin: 0 0 1rem;
+  padding: 1rem;
+  color: #922b21;
+  background: #fdecea;
+  border-radius: 8px;
+}
+
+.eval-form__error-link {
+  display: inline-block;
+  margin-right: 1rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--brand, #e85d04);
+}
+
+.eval-form__autosave {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--success);
+}
+
+.eval-form__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px 20px;
+}
+
+.eval-form__field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.eval-form__field-label {
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+.eval-form__field-select {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 0.9375rem;
+  font-family: inherit;
+  color: var(--text-strong);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+}
+
+.eval-form__field-select:focus {
+  outline: 2px solid var(--brand-soft);
+  border-color: var(--brand);
+}
+
+.eval-form__field-input {
+  height: 42px;
+  padding: 0 14px;
+  font-family: inherit;
+  font-size: 0.9375rem;
+  color: var(--text-strong);
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+@media (max-width: 640px) {
+  .eval-form__topbar {
+    padding-inline: 16px;
+  }
+
+  .eval-form__grid {
+    grid-template-columns: 1fr;
+  }
+}

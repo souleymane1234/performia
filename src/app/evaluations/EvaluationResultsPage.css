@@ -1,0 +1,134 @@
+.eval-form__topbar .eval-form__back {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  padding: 0;
+}
+
+.eval-results__summary-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.eval-results__name {
+  margin: 0 0 6px;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-strong);
+}
+
+.eval-results__meta {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+
+.eval-results__score-block {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.eval-results__score-value {
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--brand);
+}
+
+.eval-results__mention {
+  padding: 4px 12px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  border-radius: var(--radius-full);
+}
+
+.eval-results__mention--excellent,
+.eval-results__mention--tres_bon {
+  color: var(--success);
+  background: var(--success-bg);
+}
+
+.eval-results__mention--bon {
+  color: var(--brand);
+  background: var(--brand-soft);
+}
+
+.eval-results__mention--passable {
+  color: var(--warning);
+  background: var(--warning-bg);
+}
+
+.eval-results__mention--insuffisant {
+  color: var(--danger);
+  background: var(--danger-bg);
+}
+
+.eval-results__global-bar {
+  height: 10px;
+  background: var(--bg-muted);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+  margin-bottom: 14px;
+}
+
+.eval-results__global-fill {
+  height: 100%;
+  background: var(--brand);
+  border-radius: var(--radius-full);
+  transition: width 0.4s ease;
+}
+
+.eval-results__breakdown {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+
+.eval-results__form-ref {
+  margin: 10px 0 0;
+  font-size: 0.8125rem;
+  color: var(--text-muted);
+}
+
+.eval-results__reco {
+  border-left: 3px solid var(--brand);
+}
+
+.eval-results__reco-title {
+  margin: 0 0 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-strong);
+}
+
+.eval-results__reco-body {
+  margin: 0;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: var(--text-muted);
+}
+
+.eval-results__steps-lead {
+  margin: 0 0 10px;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--text-strong);
+}
+
+.eval-results__steps {
+  margin: 0;
+  padding-left: 20px;
+  font-size: 0.875rem;
+  line-height: 1.8;
+  color: var(--text-muted);
+}

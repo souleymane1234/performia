@@ -1,0 +1,33 @@
+.chart-skeleton {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  min-height: 280px;
+  padding: 24px;
+  background: var(--bg-subtle);
+  border-radius: var(--radius);
+}
+
+.chart-skeleton__bars {
+  width: 100%;
+  max-width: 400px;
+  height: 180px;
+  background: linear-gradient(
+    90deg,
+    var(--border) 0%,
+    var(--bg-muted) 50%,
+    var(--border) 100%
+  );
+  background-size: 200% 100%;
+  border-radius: var(--radius);
+  animation: chart-shimmer 1.2s ease-in-out infinite;
+}
+
+@keyframes chart-shimmer {
+  0% {
+    background-position: 100% 0;
+  }
+  100% {
+    background-position: -100% 0;
+  }
+}

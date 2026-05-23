@@ -1,0 +1,31 @@
+.view-toggle {
+  display: inline-flex;
+  padding: 4px;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-full);
+}
+
+.view-toggle__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  background: transparent;
+  border: none;
+  border-radius: var(--radius-full);
+  transition: background 0.2s, color 0.2s;
+}
+
+.view-toggle__btn:hover {
+  color: var(--text-strong);
+}
+
+.view-toggle__btn--active {
+  color: var(--brand);
+  background: var(--bg);
+  box-shadow: var(--shadow-sm);
+}

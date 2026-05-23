@@ -1,0 +1,312 @@
+.evaluations-page {
+  flex: 1;
+  padding: 24px 28px 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.evaluations-page__campaign {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 22px 24px;
+  background: linear-gradient(135deg, var(--brand-soft) 0%, var(--bg) 60%);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+
+.evaluations-page__campaign-badge {
+  display: inline-block;
+  margin-bottom: 10px;
+  padding: 4px 10px;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--brand);
+  background: var(--bg);
+  border-radius: var(--radius-full);
+}
+
+.evaluations-page__campaign-title {
+  margin: 0 0 6px;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-strong);
+}
+
+.evaluations-page__campaign-meta,
+.evaluations-page__campaign-deadline {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+
+.evaluations-page__campaign-deadline {
+  margin-top: 8px;
+}
+
+.evaluations-page__campaign-deadline strong {
+  color: var(--text-strong);
+}
+
+.evaluations-page__campaign-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.evaluations-page__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 40px;
+  padding: 0 18px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text-strong);
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.evaluations-page__btn--ghost:hover {
+  border-color: var(--brand);
+  color: var(--brand);
+}
+
+.evaluations-page__btn--primary {
+  color: #fff;
+  background: var(--brand);
+  border-color: var(--brand);
+}
+
+.evaluations-page__btn--primary:hover {
+  background: var(--brand-hover);
+  border-color: var(--brand-hover);
+}
+
+.evaluations-page__stats {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 14px;
+}
+
+.evaluations-page__stat {
+  padding: 16px 18px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.evaluations-page__stat-value {
+  display: block;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-strong);
+  letter-spacing: -0.02em;
+}
+
+.evaluations-page__stat--brand .evaluations-page__stat-value {
+  color: var(--brand);
+}
+
+.evaluations-page__stat--success .evaluations-page__stat-value {
+  color: var(--success);
+}
+
+.evaluations-page__stat--warning .evaluations-page__stat-value {
+  color: var(--warning);
+}
+
+.evaluations-page__stat-label {
+  font-size: 0.8125rem;
+  color: var(--text-muted);
+}
+
+.evaluations-page__table-section {
+  padding: 20px 22px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.evaluations-page__toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.evaluations-page__filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.evaluations-page__filter {
+  padding: 8px 14px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  background: var(--bg-subtle);
+  border: 1px solid transparent;
+  border-radius: var(--radius-full);
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.evaluations-page__filter:hover {
+  color: var(--text-strong);
+}
+
+.evaluations-page__filter--active {
+  color: var(--brand);
+  background: var(--brand-soft);
+  border-color: rgba(59, 123, 246, 0.25);
+}
+
+.evaluations-page__count {
+  font-size: 0.8125rem;
+  color: var(--text-muted);
+}
+
+.evaluations-page__table-wrap {
+  overflow-x: auto;
+}
+
+.evaluations-page__table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+}
+
+.evaluations-page__table th {
+  padding: 10px 12px;
+  text-align: left;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+  border-bottom: 1px solid var(--border);
+}
+
+.evaluations-page__table td {
+  padding: 14px 12px;
+  border-bottom: 1px solid var(--border);
+  vertical-align: middle;
+}
+
+.evaluations-page__table tbody tr:hover {
+  background: var(--bg-subtle);
+}
+
+.evaluations-page__name {
+  display: block;
+  font-weight: 600;
+  color: var(--text-strong);
+}
+
+.evaluations-page__role {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.evaluations-page__status {
+  display: inline-block;
+  padding: 4px 10px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  border-radius: var(--radius-full);
+}
+
+.evaluations-page__status--draft {
+  color: var(--text-muted);
+  background: var(--bg-muted);
+}
+
+.evaluations-page__status--in_progress {
+  color: var(--brand);
+  background: var(--brand-soft);
+}
+
+.evaluations-page__status--submitted {
+  color: var(--warning);
+  background: var(--warning-bg);
+}
+
+.evaluations-page__status--validated,
+.evaluations-page__status--closed {
+  color: var(--success);
+  background: var(--success-bg);
+}
+
+.evaluations-page__progress {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 120px;
+}
+
+.evaluations-page__progress-bar {
+  height: 6px;
+  max-width: 80px;
+  background: var(--brand);
+  border-radius: var(--radius-full);
+}
+
+.evaluations-page__progress span {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.evaluations-page__bool {
+  font-size: 0.8125rem;
+  color: var(--text-muted);
+}
+
+.evaluations-page__bool--yes {
+  font-weight: 600;
+  color: var(--success);
+}
+
+.evaluations-page__row-action {
+  padding: 6px 12px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--brand);
+  background: transparent;
+  border: 1px solid var(--brand);
+  border-radius: var(--radius-full);
+}
+
+.evaluations-page__row-action:hover {
+  color: #fff;
+  background: var(--brand);
+}
+
+@media (max-width: 1100px) {
+  .evaluations-page__stats {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .evaluations-page {
+    padding: 16px;
+  }
+
+  .evaluations-page__stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

@@ -1,0 +1,159 @@
+.service-heatmap__grid {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.service-heatmap__row {
+  display: grid;
+  grid-template-columns: 1.4fr repeat(5, minmax(72px, 1fr));
+  gap: 12px;
+  align-items: center;
+  padding: 12px 16px;
+  font-size: 0.875rem;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.service-heatmap__row--head {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+  background: transparent;
+  border: none;
+  padding: 0 16px 8px;
+}
+
+.service-heatmap__name {
+  font-weight: 600;
+  color: var(--text-strong);
+}
+
+.service-heatmap__score {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  padding: 4px 10px;
+  font-weight: 700;
+  border-radius: var(--radius);
+}
+
+.service-heatmap__score--high {
+  color: var(--success);
+  background: var(--success-bg);
+}
+
+.service-heatmap__score--mid {
+  color: var(--brand);
+  background: var(--brand-soft);
+}
+
+.service-heatmap__score--low {
+  color: var(--danger);
+  background: var(--danger-bg);
+}
+
+.service-heatmap__trend {
+  font-weight: 600;
+  color: var(--success);
+}
+
+.service-heatmap__trend--down {
+  color: var(--warning);
+}
+
+.service-heatmap__pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 24px;
+  height: 24px;
+  padding: 0 8px;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  border-radius: var(--radius-full);
+}
+
+.service-heatmap__pill--alert {
+  color: var(--danger);
+  background: var(--danger-bg);
+}
+
+.service-heatmap__pill--training {
+  color: var(--brand);
+  background: var(--brand-soft);
+}
+
+.service-heatmap__legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 14px;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.service-heatmap__dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  margin-right: 6px;
+  border-radius: 3px;
+  vertical-align: middle;
+}
+
+.service-heatmap__dot--high {
+  background: var(--success);
+}
+
+.service-heatmap__dot--mid {
+  background: var(--brand);
+}
+
+.service-heatmap__dot--low {
+  background: var(--danger);
+}
+
+@media (max-width: 900px) {
+  .service-heatmap__row {
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+
+  .service-heatmap__row--head {
+    display: none;
+  }
+
+  .service-heatmap__row > span::before {
+    display: block;
+    font-size: 0.6875rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    margin-bottom: 2px;
+  }
+
+  .service-heatmap__row > span:nth-child(2)::before {
+    content: 'Effectif';
+  }
+  .service-heatmap__row > span:nth-child(3)::before {
+    content: 'Score';
+  }
+  .service-heatmap__row > span:nth-child(4)::before {
+    content: 'Évolution';
+  }
+  .service-heatmap__row > span:nth-child(5)::before {
+    content: 'Alertes';
+  }
+  .service-heatmap__row > span:nth-child(6)::before {
+    content: 'Formation';
+  }
+
+  .service-heatmap__name {
+    grid-column: 1 / -1;
+  }
+}

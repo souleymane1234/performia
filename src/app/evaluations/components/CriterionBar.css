@@ -1,0 +1,59 @@
+.criterion-bar {
+  display: grid;
+  grid-template-columns: 200px 1fr 48px;
+  gap: 16px;
+  align-items: center;
+  padding: 10px 0;
+}
+
+.criterion-bar__label {
+  font-size: 0.875rem;
+  color: var(--text-strong);
+}
+
+.criterion-bar__track {
+  height: 8px;
+  background: var(--bg-muted);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.criterion-bar__fill {
+  height: 100%;
+  border-radius: var(--radius-full);
+  transition: width 0.3s ease;
+}
+
+.criterion-bar__fill--high {
+  background: var(--success);
+}
+
+.criterion-bar__fill--mid {
+  background: var(--brand);
+}
+
+.criterion-bar__fill--low {
+  background: var(--warning);
+}
+
+.criterion-bar__score {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-align: right;
+}
+
+@media (max-width: 720px) {
+  .criterion-bar {
+    grid-template-columns: 1fr 48px;
+    gap: 8px;
+  }
+
+  .criterion-bar__label {
+    grid-column: 1 / -1;
+  }
+
+  .criterion-bar__track {
+    grid-column: 1;
+  }
+}
